@@ -6,3 +6,10 @@
 #KODIPROP:inputstream.adaptive.license_key=YOUR_LICENSE_SERVER_URL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://sonygnondrm.sonyliv.com/DASH/d2713cb813084b0eb9151919da91231f/1791469222/baseline-std-v4/Show_set_Kaun_Banega_Crorepati_Season_18_E0044_IND_08102026_R1_hin_baseline-800300010.mpd?hdnea=exp=1796061609~acl=/*~id=f018dd856415445d8186e1e28372ffc4-1795756829675~hmac=731d27548b75c867b61692dda0e53e55a97a2c6988afa29d0e27563c2a77e6c9
+
+#EXTINF:-1 tvg-logo="https://images.slivcdn.com/videoasset_images/manage_file/1000026076/1791555847993201_KAUN_BANEGA_CROREPATI_S18_EP_45_landscape.jpg?w=360&q=low",Kaun Banega Crorepati S18 E45 - Big B Welcomes Madhuri Dixit To The Hotseat
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=YOUR_LICENSE_SERVER_URL
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://sonygnondrm.sonyliv.com/DASH/61367078ecf44efa841ef9cb3ae84e06/1791564061/baseline-std-v4/KAUNBANEGACROREPATIS18EP45SONYLIVINDIACOMPILEMASTER_hin_baseline-800300010.mpd?hdnea=exp=1796082663~acl=/*~id=f018dd856415445d8186e1e28372ffc4-1795756829675~hmac=4bcd8b4fc93f75ab6812a44f72baa99415b89e15bcd66b02ef266a6510311da9
