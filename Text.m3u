@@ -1,6 +1,6 @@
 
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://example.com/posters/kbc.jpg",Kaun Banega Crorepati S18 E44 - Ananya Mishra Faces The Ultimate Test
+#EXTINF:-1 tvg-logo="https://images.slivcdn.com/videoasset_images/manage_file/1000026016/1791455156893465_KAUN-BANEGA-CROREPATI-S18-EP-44_landscape.jpg?w=360&q=low",Kaun Banega Crorepati S18 E44 - Ananya Mishra Faces The Ultimate Test
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=YOUR_LICENSE_SERVER_URL
