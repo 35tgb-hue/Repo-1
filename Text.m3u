@@ -1,4 +1,3 @@
-
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://images.slivcdn.com/videoasset_images/manage_file/1000026016/1791455156893465_KAUN-BANEGA-CROREPATI-S18-EP-44_landscape.jpg?w=360&q=low",Kaun Banega Crorepati S18 E44 - Ananya Mishra Faces The Ultimate Test
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -13,3 +12,8 @@ https://sonygnondrm.sonyliv.com/DASH/d2713cb813084b0eb9151919da91231f/1791469222
 #KODIPROP:inputstream.adaptive.license_key=YOUR_LICENSE_SERVER_URL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://sonygnondrm.sonyliv.com/DASH/61367078ecf44efa841ef9cb3ae84e06/1791564061/baseline-std-v4/KAUNBANEGACROREPATIS18EP45SONYLIVINDIACOMPILEMASTER_hin_baseline-800300010.mpd?hdnea=exp=1796082663~acl=/*~id=f018dd856415445d8186e1e28372ffc4-1795756829675~hmac=4bcd8b4fc93f75ab6812a44f72baa99415b89e15bcd66b02ef266a6510311da9
+
+#EXTINF:-1 tvg-name="Hungama" group-title="Kids",Hungama
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ExoPlayerLib/2.11.7
+https://jiotvpllive.cdn.jio.com/bpk-tv/Hungama_BTS/WDVLive/index.mpd?__hdnea__=st=1796119844~exp=1796141444~acl=/bpk-tv/Hungama_BTS/WDVLive/*~hmac=bdd9dbd936d399705f59008ab6a2223dcaa75bd187f915cc914d4f17e6f827aa
