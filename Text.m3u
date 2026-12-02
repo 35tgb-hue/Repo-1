@@ -1,12 +1,12 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://images.slivcdn.com/videoasset_images/manage_file/1000026016/1791455156893465_KAUN-BANEGA-CROREPATI-S18-EP-44_landscape.jpg?w=360&q=low",Kaun Banega Crorepati S18 E44 - Ananya Mishra Faces The Ultimate Test
+#EXTINF:-1 tvg-logo="https://images.slivcdn.com/videoasset_images/manage_file/1000026016/1791455156893465_KAUN-BANEGA-CROREPATI-S18-EP-44_landscape.jpg?w=360&q=low" group-title="Kaun Banega Crorepati", Kaun Banega Crorepati S18 E44 - Ananya Mishra Faces The Ultimate Test
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=YOUR_LICENSE_SERVER_URL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://sonygnondrm.sonyliv.com/DASH/d2713cb813084b0eb9151919da91231f/1791469222/baseline-std-v4/Show_set_Kaun_Banega_Crorepati_Season_18_E0044_IND_08102026_R1_hin_baseline-800300010.mpd?hdnea=exp=1796253960~acl=/*~id=f018dd856415445d8186e1e28372ffc4-1795756829675~hmac=3ce98cb04ea240081df9a66b60e4378fcba38a90c3fe9ccfb4fe7cc1a7fd4d32
 
-#EXTINF:-1 tvg-logo="https://images.slivcdn.com/videoasset_images/manage_file/1000026076/1791555847993201_KAUN_BANEGA_CROREPATI_S18_EP_45_landscape.jpg?w=360&q=low",Kaun Banega Crorepati S18 E45 - Big B Welcomes Madhuri Dixit To The Hotseat
+#EXTINF:-1 tvg-logo="https://images.slivcdn.com/videoasset_images/manage_file/1000026076/1791555847993201_KAUN_BANEGA_CROREPATI_S18_EP_45_landscape.jpg?w=360&q=low" group-title="Kaun Banega Crorepati",Kaun Banega Crorepati S18 E45 - Big B Welcomes Madhuri Dixit To The Hotseat
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=YOUR_LICENSE_SERVER_URL
