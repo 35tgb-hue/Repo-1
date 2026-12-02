@@ -19,4 +19,5 @@ https://sonygnondrm.sonyliv.com/DASH/61367078ecf44efa841ef9cb3ae84e06/1791564061
 #KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1796191817~exp=1796213417~acl=/bpk-tv/Hungama_BTS/WDVLive/*~hmac=1785090ff60baf7336a84dbc6a0f94056b27eec5079ca304a575cc169d068322
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f1da7b6a6f59593c834b971461aa0eb9:4313619138bbf79b92234e81cbdb323f,0c3c8497ed525ed898b59a59a91bc882:1a5a0bab9563df7efce66756d4adc2f2,49f46ad1b8a05ccdba6583cb562a5eac:4c3eaa2a5947038a0e6d1714760b3f4b,c8883724857d5da4b4e004a6eafc26ab:beaa64b0c89dc4daacc59c021d045ce9,a0a9e8b52e6c54e79ad9b828fe197bfd:23be7413f650ba3bb1acc07ca71bbf8f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://jiotvpllive.cdn.jio.com/bpk-tv/Hungama_BTS/WDVLive/index.mpd
