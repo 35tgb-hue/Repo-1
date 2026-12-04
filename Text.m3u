@@ -1,17 +1,17 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://images.slivcdn.com/videoasset_images/manage_file/1000026016/1791455156893465_KAUN-BANEGA-CROREPATI-S18-EP-44_landscape.jpg?w=360&q=low" group-title="Kaun Banega Crorepati", Kaun Banega Crorepati S18 E44 - Ananya Mishra Faces The Ultimate Test
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=YOUR_LICENSE_SERVER_URL
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://sonygnondrm.sonyliv.com/DASH/d2713cb813084b0eb9151919da91231f/1791469222/baseline-std-v4/Show_set_Kaun_Banega_Crorepati_Season_18_E0044_IND_08102026_R1_hin_baseline-800300010.mpd?hdnea=exp=1796253960~acl=/*~id=f018dd856415445d8186e1e28372ffc4-1795756829675~hmac=3ce98cb04ea240081df9a66b60e4378fcba38a90c3fe9ccfb4fe7cc1a7fd4d32
-
 #EXTINF:-1 tvg-logo="https://images.slivcdn.com/videoasset_images/manage_file/1000026076/1791555847993201_KAUN_BANEGA_CROREPATI_S18_EP_45_landscape.jpg?w=360&q=low" group-title="Kaun Banega Crorepati",Kaun Banega Crorepati S18 E45 - Big B Welcomes Madhuri Dixit To The Hotseat
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=YOUR_LICENSE_SERVER_URL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://sonygnondrm.sonyliv.com/DASH/61367078ecf44efa841ef9cb3ae84e06/1791564061/baseline-std-v4/KAUNBANEGACROREPATIS18EP45SONYLIVINDIACOMPILEMASTER_hin_baseline-800300010.mpd?hdnea=exp=1796253990~acl=/*~id=f018dd856415445d8186e1e28372ffc4-1795756829675~hmac=40d125e97b647893e7315b6187a9db11e11ac15006e4dbbc283da8ec644d237a
+https://sonygnondrm.sonyliv.com/DASH/61367078ecf44efa841ef9cb3ae84e06/1791564061/baseline-std-v4/KAUNBANEGACROREPATIS18EP45SONYLIVINDIACOMPILEMASTER_hin_baseline-800300010.mpd?hdnea=exp=1796405129~acl=/*~id=f018dd856415445d8186e1e28372ffc4-1795756829675~hmac=7f83b0f2c23bdbb27e4821dd076b32ae4001a02b8bc24270a4b7d7d76440dcf6
+
+#EXTINF:-1 tvg-logo="https://images.slivcdn.com/videoasset_images/manage_file/1000026189/1791807946843216_KAUN-BANEGA-CROREPATI-S18-EP-46_landscape_thumb.jpg?w=360&q=low" group-title="Kaun Banega Crorepati", Kaun Banega Crorepati S18 E46 - Rishabh Gurwara Takes The Hotseat
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=YOUR_LICENSE_SERVER_URL
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://sonygnondrm.sonyliv.com/DASH/c973826a14a44cfba193f732f6d49510/1791806531/baseline-std-v4/Show_set_Kaun_Banega_Crorepati_Season_18_E0046_IND_12102026_hin_baseline-800300010.mpd?hdnea=exp=1796405163~acl=/*~id=f018dd856415445d8186e1e28372ffc4-1795756829675~hmac=12e66b14eff948ebf6eedd3a2ec0c0df8b2109963b7d14d3a6599df7dbf07027
 
 #EXTINF:-1 tvg-id="1" tvg-name="Hungama TV" tvg-logo="https://img.media.jio.com/tvpimages/86/46/302072_1753187422003_l_medium.jpg" group-title="Kids" tvg-language="Hindi",Hungama TV
 #KODIPROP:inputstream=inputstream.adaptive
