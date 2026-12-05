@@ -25,7 +25,7 @@ jobs:
         run: npm install
 
       - name: Install Chromium
-  run: npx playwright install chromium
+  run: npx playwright install chromiu
 
       - name: Run SonyLIV detection
         run: npm test
