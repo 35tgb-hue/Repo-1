@@ -9,7 +9,12 @@ const detected = new Map();
 function redactUrl(rawUrl) {
   try {
     const url = new URL(rawUrl);
-    return `${url.origin}${url.pathname}${url.search ? "?[signed query hidden]" : ""}`;
+
+    return (
+      url.origin +
+      url.pathname +
+      (url.search ? "?[signed query hidden]" : "")
+    );
   } catch {
     return "[URL hidden]";
   }
@@ -31,6 +36,7 @@ function isMpdUrl(rawUrl) {
 
   const page = await browser.newPage();
 
+  // Detect MPD requests
   page.on("request", request => {
     const url = request.url();
 
@@ -44,6 +50,23 @@ function isMpdUrl(rawUrl) {
     }
   });
 
+  // Detect 403 forbidden responses
+  page.on("response", response => {
+    if (response.status() === 403) {
+      try {
+        const url = new URL(response.url());
+
+        console.log(
+          "403 REQUEST:",
+          url.hostname + url.pathname
+        );
+      } catch {
+        console.log("403 REQUEST: [URL hidden]");
+      }
+    }
+  });
+
+  // Detect DASH manifest responses
   page.on("response", async response => {
     const url = response.url();
 
@@ -69,12 +92,27 @@ function isMpdUrl(rawUrl) {
         );
       }
     } catch (error) {
-      console.log("Response inspection warning:", error.message);
+      console.log(
+        "Response inspection warning:",
+        error.message
+      );
     }
   });
 
+  // Browser errors
   page.on("pageerror", error => {
     console.log("Page error:", error.message);
+  });
+
+  // Failed network requests (without query tokens)
+  page.on("requestfailed", request => {
+    const failure = request.failure();
+
+    console.log(
+      "REQUEST FAILED:",
+      redactUrl(request.url()),
+      failure?.errorText || "Unknown error"
+    );
   });
 
   try {
@@ -86,20 +124,38 @@ function isMpdUrl(rawUrl) {
       timeout: 60000
     });
 
-    console.log("Page HTTP status:", response?.status() ?? "unknown");
-    console.log("Page title:", await page.title());
+    console.log(
+      "Page HTTP status:",
+      response?.status() ?? "unknown"
+    );
+
+    console.log(
+      "Final page URL:",
+      redactUrl(page.url())
+    );
+
+    console.log(
+      "Page title:",
+      await page.title()
+    );
 
     await page.waitForTimeout(60000);
 
+    console.log("--------------------------------");
+
     if (detected.size > 0) {
-      console.log("--------------------------------");
       console.log("RESULT: MPD_DETECTED");
-      console.log("Detected manifest entries:", detected.size);
+      console.log(
+        "Detected manifest entries:",
+        detected.size
+      );
       console.log("Signed query parameters were not printed.");
     } else {
-      console.log("--------------------------------");
       console.log("RESULT: NO_MPD_DETECTED");
-      console.log("No MPD request or DASH manifest response was observed.");
+      console.log(
+        "No MPD request or DASH manifest response was observed."
+      );
+
       process.exitCode = 2;
     }
   } catch (error) {
