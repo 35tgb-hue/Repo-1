@@ -1,49 +1,105 @@
+
 const { chromium } = require("playwright");
 
 const EPISODE_URL =
-  "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/sujeet-kumar-s-journey-to-the-jackpot-1090557937?watch=true";
+  "https://www.sonyliv.com/shows/kaun-banega-crorepati-1700000195/shweta-shirish-umre-takes-the-hot-seat-1090548004?watch=true";
 
-function hideQuery(url) {
+const detected = new Map();
+
+function redactUrl(rawUrl) {
   try {
-    const parsed = new URL(url);
-    return `${parsed.origin}${parsed.pathname}${parsed.search ? "?[query hidden]" : ""}`;
+    const url = new URL(rawUrl);
+    return `${url.origin}${url.pathname}${url.search ? "?[signed query hidden]" : ""}`;
   } catch {
     return "[URL hidden]";
   }
 }
 
+function isMpdUrl(rawUrl) {
+  try {
+    const url = new URL(rawUrl);
+    return url.pathname.toLowerCase().endsWith(".mpd");
+  } catch {
+    return false;
+  }
+}
+
 (async () => {
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({
+    headless: true
+  });
+
   const page = await browser.newPage();
-  const found = new Map();
 
   page.on("request", request => {
     const url = request.url();
-    if (/\.mpd(?:$|[?#])/i.test(url)) {
-      found.set(url, { source: "request", status: "not checked" });
-      console.log("MPD request detected:", hideQuery(url));
+
+    if (isMpdUrl(url)) {
+      detected.set(url, {
+        status: "Request observed",
+        type: request.resourceType()
+      });
+
+      console.log("MPD REQUEST:", redactUrl(url));
     }
   });
 
-  page.on("response", response => {
+  page.on("response", async response => {
     const url = response.url();
-    if (/\.mpd(?:$|[?#])/i.test(url)) {
-      found.set(url, { source: "response", status: response.status() });
-      console.log(`MPD response detected (HTTP ${response.status()}):`, hideQuery(url));
+
+    try {
+      const headers = await response.allHeaders();
+      const contentType = headers["content-type"] || "";
+
+      const mpd =
+        isMpdUrl(url) ||
+        contentType.toLowerCase().includes("application/dash+xml");
+
+      if (mpd) {
+        detected.set(url, {
+          status: response.status(),
+          contentType
+        });
+
+        console.log(
+          "MPD RESPONSE:",
+          response.status(),
+          contentType,
+          redactUrl(url)
+        );
+      }
+    } catch (error) {
+      console.log("Response inspection warning:", error.message);
     }
+  });
+
+  page.on("pageerror", error => {
+    console.log("Page error:", error.message);
   });
 
   try {
-    console.log("Opening the public episode page. No sign-in, playback click, or access-control bypass is performed.");
-    await page.goto(EPISODE_URL, { waitUntil: "domcontentloaded", timeout: 60000 });
-    await page.waitForTimeout(45000);
+    console.log("Opening the specified SonyLIV episode...");
+    console.log("Monitoring network requests for 60 seconds.");
 
-    if (found.size > 0) {
-      console.log(`RESULT: MPD_DETECTED (${found.size} unique MPD URL(s)).`);
-      console.log("This confirms detection on this one page only; it does not verify playback, URL conversion, other episodes, or scheduled playlist updates.");
+    const response = await page.goto(EPISODE_URL, {
+      waitUntil: "domcontentloaded",
+      timeout: 60000
+    });
+
+    console.log("Page HTTP status:", response?.status() ?? "unknown");
+    console.log("Page title:", await page.title());
+
+    await page.waitForTimeout(60000);
+
+    if (detected.size > 0) {
+      console.log("--------------------------------");
+      console.log("RESULT: MPD_DETECTED");
+      console.log("Detected manifest entries:", detected.size);
+      console.log("Signed query parameters were not printed.");
     } else {
-      console.log("RESULT: NO_MPD_DETECTED during the observation window.");
-      console.log("The page may require normal user interaction, a different browser context, or may not expose an MPD request during page load.");
+      console.log("--------------------------------");
+      console.log("RESULT: NO_MPD_DETECTED");
+      console.log("No MPD request or DASH manifest response was observed.");
       process.exitCode = 2;
     }
   } catch (error) {
