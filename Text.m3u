@@ -4,11 +4,11 @@
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=YOUR_LICENSE_SERVER_URL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://sonygnondrm.sonyliv.com/DASH/c973826a14a44cfba193f732f6d49510/1791806531/baseline-std-v4/Show_set_Kaun_Banega_Crorepati_Season_18_E0046_IND_12102026_hin_baseline-800300010.mpd?hdnea=exp=1796757357~acl=/*~id=f018dd856415445d8186e1e28372ffc4-1795756829675~hmac=dd9641b818ea363ed58c727b03f81feb9787fa877f25a213da060e0c5c363c9f
+https://sonygnondrm.sonyliv.com/DASH/c973826a14a44cfba193f732f6d49510/1791806531/baseline-std-v4/Show_set_Kaun_Banega_Crorepati_Season_18_E0046_IND_12102026_hin_baseline-800300010.mpd?hdnea=exp=1796836320~acl=/*~id=f018dd856415445d8186e1e28372ffc4-1795756829675~hmac=b16a1bd3774297c82879e2631b9ff19393630c67de95ca837063f2b3d39d7a38
 
 #EXTINF:-1 tvg-logo="https://images.slivcdn.com/videoasset_images/manage_file/1000026233/179188595010636_KAUN-BANEGA-CROREPATI-S18-EP-47_landscape.jpg?w=360&q=low" group-title="Kaun Banega Crorepati", Kaun Banega Crorepati S18 E47 - Shweta Shirish Umre Takes The Hotseat
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=YOUR_LICENSE_SERVER_URL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://sonygnondrm.sonyliv.com/DASH/91be2e24da024f72bcc30bbd67fa911f/1791884757/baseline-std-v4/Show_set_Kaun_Banega_Crorepati_Season_18_E0047_IND_13102026_hin_baseline-800300010.mpd?hdnea=exp=1796757380~acl=/*~id=f018dd856415445d8186e1e28372ffc4-1795756829675~hmac=39f570b465dbdef56d9c9d152a0cb2eb0a5f1f7db7818b38ca4a1550e93fcb48
+https://sonygnondrm.sonyliv.com/DASH/91be2e24da024f72bcc30bbd67fa911f/1791884757/baseline-std-v4/Show_set_Kaun_Banega_Crorepati_Season_18_E0047_IND_13102026_hin_baseline-800300010.mpd?hdnea=exp=1796836346~acl=/*~id=f018dd856415445d8186e1e28372ffc4-1795756829675~hmac=bb0722f7624e68acb03d8760a629165b3cbe0430bec1aeb28e62d742a430d8fd
