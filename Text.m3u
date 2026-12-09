@@ -1,9 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://images.slivcdn.com/videoasset_images/manage_file/1000026189/1791807946843216_KAUN-BANEGA-CROREPATI-S18-EP-46_landscape_thumb.jpg?w=360&q=low" group-title="Kaun Banega Crorepati", Kaun Banega Crorepati S18 E46 - Rishabh Gurwara Takes The Hotseat
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=YOUR_LICENSE_SERVER_URL
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://sonygnondrm.sonyliv.com/DASH/c973826a14a44cfba193f732f6d49510/1791806531/baseline-std-v4/Show_set_Kaun_Banega_Crorepati_Season_18_E0046_IND_12102026_hin_baseline-800300010.mpd?hdnea=exp=1796836320~acl=/*~id=f018dd856415445d8186e1e28372ffc4-1795756829675~hmac=b16a1bd3774297c82879e2631b9ff19393630c67de95ca837063f2b3d39d7a38
 
 #EXTINF:-1 tvg-logo="https://images.slivcdn.com/videoasset_images/manage_file/1000026233/179188595010636_KAUN-BANEGA-CROREPATI-S18-EP-47_landscape.jpg?w=360&q=low" group-title="Kaun Banega Crorepati", Kaun Banega Crorepati S18 E47 - Shweta Shirish Umre Takes The Hotseat
