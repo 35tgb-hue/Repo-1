@@ -1,12 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://images.slivcdn.com/videoasset_images/manage_file/1000026672/1792393949220804_KAUN_BANEGA_CROREPATI_S18_EP_51_landscape_thumbnail.jpeg?w=360&q=low" group-title="Kaun Banega Crorepati", Kaun Banega Crorepati S18 E51 - Rajlaxmi Swain On The Hot Seat
-https://sonygnondrm.sonyliv.com/DASH/606f0f8e47254c268f600447841486ca/1792391008/baseline-std-v4/Show_set_Kaun_Banega_Crorepati_Season_18_Format2026_E0051_IND_19102026_hin_baseline-800300010.mpd?hdnea=exp=1798235583~acl=/*~id=f018dd856415445d8186e1e28372ffc4-1795756829675~hmac=655446a10457849f8173d32a924c4569e5f6a23028ea00a746ee03db5a70fff7
-#EXTINF:-1 tvg-logo="https://images.slivcdn.com/videoasset_images/manage_file/1000026785/1792494383649231_KAUN_BANEGA_CROREPATI_S18_EP_52_landscape_thumbnail.jpeg?w=360&q=low" group-title="Kaun Banega Crorepati", Kaun Banega Crorepati S18 E52 - Abhishek Debsharma Takes The Hot Seat
-ENTER_STREAM_URL_HERE
 #EXTINF:-1 tvg-logo="https://images.slivcdn.com/videoasset_images/manage_file/1000026867/1792575981103358_KAUN_BANEGA_CROREPATI_S18_EP_53_landscape_thumbnail.jpeg?w=360&q=low" group-title="Kaun Banega Crorepati", Kaun Banega Crorepati S18 E53 - Manjusha Shirsath Takes The Hot Seat
-ENTER_STREAM_URL_HERE
+https://sonygnondrm.sonyliv.com/DASH/196c7419a87643d9bd1b76e5bb1b3312/1792574659/baseline-std-v4/Show_set_Kaun_Banega_Crorepati_Season_18_E0053_IND_21102026_hin_baseline-800300010.mpd?hdnea=exp=1798744367~acl=/*~id=f018dd856415445d8186e1e28372ffc4-1795756829675~hmac=5c6edd15c5f0dde3abd1a024de5bcdbaa23cfe23eac5399929f57b01bf7cf86e
 #EXTINF:-1 tvg-logo="https://images.slivcdn.com/videoasset_images/manage_file/1000026964/1792655085186137_KAUN_BANEGA_CROREPATI_S18_landscape_thumbnail.jpeg?w=360&q=low" group-title="Kaun Banega Crorepati", Kaun Banega Crorepati S18 E54 - Monika Jangid On The Hot Seat
-ENTER_STREAM_URL_HERE
+https://sonygnondrm.sonyliv.com/DASH/9d883563278d4e9e86fa279e2fcdabce/1792651354/baseline-std-v4/Show_set_Kaun_Banega_Crorepati_Season_18_Format2026_E0054_IND_22102026_hin_baseline-800300010.mpd?hdnea=exp=1798744411~acl=/*~id=f018dd856415445d8186e1e28372ffc4-1795756829675~hmac=089d2c418fe4404dbe88358a20b82ad32223781d22111d50fffcb07d8618977c
 #EXTINF:-1 tvg-logo="https://images.slivcdn.com/videoasset_images/manage_file/1000027115/1792748932152188_KAUN_BANEGA_CROREPATI_S18_EP_55_landscape_thumbnail.jpeg?w=360&q=low" group-title="Kaun Banega Crorepati", Kaun Banega Crorepati S18 E55 - Monika Jangid's Knowledge Challenge
 ENTER_STREAM_URL_HERE
 #EXTINF:-1 tvg-logo="https://images.slivcdn.com/videoasset_images/manage_file/1000027356/1793006986646117_KAUN_BANEGA_CROREPATI_S18_EP_56_landscape_thumbnail.jpeg?w=360&q=low" group-title="Kaun Banega Crorepati", Kaun Banega Crorepati S18 E56 - The Ultimate Contest Of Champions
